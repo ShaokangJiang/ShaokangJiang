@@ -1,4 +1,4 @@
-### Hi there, I'm [Shaokang](https://shaokangjiang.github.io/) 👋
+### Hi there, I'm [Shaokang](https://shaokangjiang.github.io/resume/) 👋
 
 <!--
 **ShaokangJiang/ShaokangJiang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 - 🔭 I am currently a PhD student in Software Engineering at the University of California, Irvine.
-- 📫 How to reach me: shj002@ucsd.edu
+- 📫 How to reach me: shj@uci.edu
 
 ---
 
